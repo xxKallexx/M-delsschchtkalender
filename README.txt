@@ -1,0 +1,1 @@
+GitHub Pages: Neues Repository z.B. bis-wir-uns-wiedersehen erstellen. Alle Dateien aus diesem ZIP entpacken und direkt in das Repository-Hauptverzeichnis hochladen. Settings > Pages > Deploy from a branch > main > /(root). Dann HTTPS-Link in Safari öffnen, vollständig laden lassen und zum Home-Bildschirm hinzufügen. Weihnachts- und Frühlingskalender bleiben unverändert.
